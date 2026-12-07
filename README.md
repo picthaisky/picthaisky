@@ -37,7 +37,7 @@ I have worked in IT since 2014, first in infrastructure and IT operations and no
 
 ### 1. Senic Billing Next
 
-[![CI/CD](https://github.com/picthaisky/senic-billing-next/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/picthaisky/senic-billing-next/actions/workflows/ci-cd.yml)
+[![Deploy](https://github.com/picthaisky/senic-billing-next/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/picthaisky/senic-billing-next/actions/workflows/ci-cd.yml)
 
 Billing software for Thai small businesses: tax documents, stock, recurring invoices and PromptPay payments. It has separate customer and provider applications.
 
